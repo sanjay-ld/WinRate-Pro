@@ -1,0 +1,274 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1A1A28"
+    android:padding="16dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ODDS CALCULATOR"
+        android:textColor="#FFD700"
+        android:textSize="12sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.2"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Odd Input Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ODD"
+            android:textColor="#888899"
+            android:textSize="11sp"
+            android:layout_marginEnd="8dp"
+            android:minWidth="60dp" />
+
+        <TextView
+            android:id="@+id/tvOddInput"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:background="#0D0D18"
+            android:textColor="#FFD700"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:hint="1.00"
+            android:textColorHint="#444455"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+    <!-- Amount Input Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="STAKE"
+            android:textColor="#888899"
+            android:textSize="11sp"
+            android:layout_marginEnd="8dp"
+            android:minWidth="60dp" />
+
+        <TextView
+            android:id="@+id/tvAmountInput"
+            android:layout_width="0dp"
+            android:layout_height="44dp"
+            android:layout_weight="1"
+            android:background="#0D0D18"
+            android:textColor="#FFFFFF"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:hint="&#8377;0"
+            android:textColorHint="#444455"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+    <!-- Custom Numpad -->
+    <LinearLayout
+        android:id="@+id/numpadLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone">
+
+        <!-- Row 1: 1 2 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <Button android:id="@+id/btn1" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="1" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="16sp"/>
+            <Button android:id="@+id/btn2" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="2" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="16sp"/>
+            <Button android:id="@+id/btn3" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="3" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:textSize="16sp"/>
+
+        </LinearLayout>
+
+        <!-- Row 2: 4 5 6 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <Button android:id="@+id/btn4" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="4" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="16sp"/>
+            <Button android:id="@+id/btn5" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="5" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="16sp"/>
+            <Button android:id="@+id/btn6" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="6" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:textSize="16sp"/>
+
+        </LinearLayout>
+
+        <!-- Row 3: 7 8 9 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="4dp">
+
+            <Button android:id="@+id/btn7" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="7" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="16sp"/>
+            <Button android:id="@+id/btn8" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="8" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="16sp"/>
+            <Button android:id="@+id/btn9" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="9" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:textSize="16sp"/>
+
+        </LinearLayout>
+
+        <!-- Row 4: . 0 ⌫ -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <Button android:id="@+id/btnDot" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="." android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="20sp"/>
+            <Button android:id="@+id/btn0" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="0" android:textColor="#FFFFFF"
+                android:background="#2A2A3A" android:layout_marginEnd="4dp" android:textSize="16sp"/>
+            <Button android:id="@+id/btnBackspace" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="44dp" android:text="⌫" android:textColor="#FF5252"
+                android:background="#2A2A3A" android:textSize="18sp"/>
+
+        </LinearLayout>
+
+        <!-- Done Button -->
+        <Button
+            android:id="@+id/btnDone"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="DONE"
+            android:textColor="#000000"
+            android:background="#FFD700"
+            android:textStyle="bold"
+            android:letterSpacing="0.15"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!-- Result Card -->
+    <LinearLayout
+        android:id="@+id/resultCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#0D0D18"
+        android:padding="12dp"
+        android:layout_marginTop="4dp"
+        android:visibility="gone">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Est. Payout"
+                android:textColor="#888899"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvEstPayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#00E676"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="6dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Profit"
+                android:textColor="#888899"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvProfit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#00E676"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Odd × Stake"
+                android:textColor="#888899"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvFormula"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#888899"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#2A2A3A"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

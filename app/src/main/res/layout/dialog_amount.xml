@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1A1A26"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvDialogTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/add_win_title"
+        android:textColor="#FFD700"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.15"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/enter_amount"
+        android:textColor="#888899"
+        android:textSize="11sp"
+        android:letterSpacing="0.2"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etAmount"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:hint="@string/amount_hint"
+        android:textColor="#FFFFFF"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:inputType="numberDecimal"
+        android:background="#0D0D18"
+        android:padding="12dp"
+        android:autofillHints="off" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/note_optional"
+        android:textColor="#888899"
+        android:textSize="11sp"
+        android:letterSpacing="0.2"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/etNote"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="@string/note_hint"
+        android:textColor="#CCCCDD"
+        android:textSize="14sp"
+        android:background="#0D0D18"
+        android:padding="12dp"
+        android:inputType="text"
+        android:autofillHints="off" />
+
+    <!-- FIXED: Added buttonBarStyle on parent and buttonBarButtonStyle on buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="24dp"
+        style="?android:attr/buttonBarStyle">
+
+        <Button
+            android:id="@+id/btnCancel"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="@string/cancel"
+            android:textColor="#888899"
+            android:background="#0D0D18"
+            android:layout_marginEnd="8dp"
+            android:letterSpacing="0.1" />
+
+        <Button
+            android:id="@+id/btnConfirm"
+            style="?android:attr/buttonBarButtonStyle"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:text="@string/confirm"
+            android:textColor="#FFFFFF"
+            android:background="#00C853"
+            android:layout_marginStart="8dp"
+            android:textStyle="bold"
+            android:letterSpacing="0.1" />
+
+    </LinearLayout>
+
+</LinearLayout>

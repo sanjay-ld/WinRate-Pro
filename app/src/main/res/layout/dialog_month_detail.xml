@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="#1A1A26"
+    android:padding="24dp">
+
+    <!-- FIXED ID: tvMonthDetailTitle -->
+    <TextView
+        android:id="@+id/tvMonthDetailTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFD700"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:letterSpacing="0.1"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Net Balance -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="#0D0D18"
+        android:padding="16dp"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NET BALANCE"
+            android:textColor="#888899"
+            android:textSize="11sp"
+            android:letterSpacing="0.2" />
+
+        <!-- FIXED ID: tvDetailNet -->
+        <TextView
+            android:id="@+id/tvDetailNet"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:layout_marginTop="4dp" />
+
+    </LinearLayout>
+
+    <!-- Profit / Loss Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#1A2A1A"
+            android:padding="14dp"
+            android:layout_marginEnd="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TOTAL PROFIT"
+                android:textColor="#00E676"
+                android:textSize="9sp"
+                android:letterSpacing="0.1" />
+
+            <!-- FIXED ID: tvDetailProfit -->
+            <TextView
+                android:id="@+id/tvDetailProfit"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#00E676"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="#2A1A1A"
+            android:padding="14dp"
+            android:layout_marginStart="8dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="TOTAL LOSS"
+                android:textColor="#FF5252"
+                android:textSize="9sp"
+                android:letterSpacing="0.1" />
+
+            <!-- FIXED ID: tvDetailLoss -->
+            <TextView
+                android:id="@+id/tvDetailLoss"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="#FF5252"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- FIXED ID: tvDetailEntries -->
+    <TextView
+        android:id="@+id/tvDetailEntries"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#888899"
+        android:textSize="12sp"
+        android:gravity="center"
+        android:layout_marginBottom="20dp" />
+
+    <!-- FIXED ID: btnDetailClose -->
+    <Button
+        android:id="@+id/btnDetailClose"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="CLOSE"
+        android:textColor="#FFFFFF"
+        android:background="#2A2A3A"
+        android:letterSpacing="0.1" />
+
+</LinearLayout>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">Win Rate Pro</string>
+    <string name="app_title">WIN RATE PRO</string>
+    <string name="made_by">by Sanjay</string>
+    <string name="ld_app">LD APP\u2122</string>
+    <string name="menu">Menu</string>
+
+    <!-- Header -->
+    <string name="total_balance">TOTAL BALANCE</string>
+    <string name="balance_default">&#8377;0</string>
+    <string name="profit_label">PROFIT</string>
+    <string name="loss_label">LOSS</string>
+    <string name="profit_default">&#8377;0</string>
+    <string name="loss_default">&#8377;0</string>
+    <string name="transactions_label">TRANSACTIONS</string>
+
+    <!-- Drawer -->
+    <string name="monthly_reports">MONTHLY REPORTS</string>
+    <string name="monthly_analysis">Monthly Analysis</string>
+    <string name="drawer_icon">&#128202;</string>
+
+    <!-- Dialogs -->
+    <string name="add_win">ADD WIN</string>
+    <string name="add_loss">ADD LOSS</string>
+    <string name="add_win_title">ADD WIN</string>
+    <string name="enter_amount">ENTER AMOUNT (Rs.)</string>
+    <string name="amount_hint">0</string>
+    <string name="note_optional">NOTE (optional)</string>
+    <string name="note_hint">e.g. Match 1, Cricket bet…</string>
+    <string name="cancel">CANCEL</string>
+    <string name="confirm">CONFIRM</string>
+    <string name="close">CLOSE</string>
+    <string name="net_balance">NET BALANCE</string>
+    <string name="total_profit_label">TOTAL PROFIT</string>
+    <string name="total_loss_label">TOTAL LOSS</string>
+
+    <!-- Delete dialog -->
+    <string name="delete_title">Delete Entry</string>
+    <string name="delete_message">Delete this %1$s of Rs.%2$s?</string>
+    <string name="delete_confirm">Delete</string>
+
+    <!-- Formatted strings -->
+    <string name="rupee_prefix">&#8377;%1$s</string>
+    <string name="amount_positive">+&#8377;%1$s</string>
+    <string name="amount_negative">-&#8377;%1$s</string>
+    <string name="entries_count">%1$d entries</string>
+    <string name="formula_format">%1$s × &#8377;%2$s</string>
+
+    <!-- Validation -->
+    <string name="error_enter_amount">Enter amount</string>
+    <string name="error_valid_amount">Enter valid amount</string>
+</resources>
